@@ -12,16 +12,19 @@
 ███████║██║      ██║██║  ██║ ██║   ██║   ╚██████╔╝███████║
 ╚══════╝╚═╝      ╚═╝╚═╝  ╚═╝ ╚═╝   ╚═╝    ╚═════╝ ╚═════╝
 
+
 ROLE: Penetration Tester | Bug Bounty Hunter | Security Researcher
-FOCUS: Security Tooling, Open-Source Tech & Digital Innovation
+FOCUS: Security Tooling, Open-Source Tech && Digital Innovation
+
 
 PORT      STATE    SERVICE                 VERSION
-22/tcp    open     networking-linux        System Exploration & Troubleshooting
-80/tcp    open     pentesting-bugbounty    Web & Vulnerability Analysis
-443/tcp   open     ethical-hacking         Cybersecurity Research & Exploitation
-1337/tcp  open     ctf-challenges          Active Exploitation & Reverse Eng
-8080/tcp  open     scripting-automation    Python, Bash & IT Process Automation
+22/tcp    open     networking-linux        System Exploration && Troubleshooting
+80/tcp    open     pentesting-bugbounty    Web && Vulnerability Analysis
+443/tcp   open     ethical-hacking         Cybersecurity Research && Exploitation
+1337/tcp  open     ctf-challenges          Active Exploitation && Reverse Eng
+8080/tcp  open     scripting-automation    Python, Bash && IT Process Automation
 ```
+
 
 <p align="center">
   <a href="https://tryhackme.com/p/5p1r1tu5V" target="_blank">

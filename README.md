@@ -5,12 +5,12 @@
 <h2 align="center">root@5p1r1tu5:~# nmap -sV -p- localhost</h2>
 
 ```yaml
- _________   _________   _________   _________   _________   _________   _________   _________ 
-
-|         | |         | |         | |         | |         | |         | |         | |         |
-|    5    | |    p    | |    1    | |    r    | |    1    | |    t    | |    u    | |    5    |
-|_________| |_________| |_________| |_________| |_________| |_________| |_________| |_________|
-|_________| |_________| |_________| |_________| |_________| |_________| |_________| |_________|
+███████╗██████╗  ██╗██████╗  ██╗████████╗██╗   ██╗███████╗
+██╔════╝██╔══██╗███║██╔══██╗███║╚══██╔══╝██║   ██║██╔════╝
+███████╗██████╔╝╚██║██████╔╝╚██║   ██║   ██║   ██║███████╗
+╚════██║██╔═══╝  ██║██╔══██╗ ██║   ██║   ██║   ██║╚════██║
+███████║██║      ██║██║  ██║ ██║   ██║   ╚██████╔╝███████║
+╚══════╝╚═╝      ╚═╝╚═╝  ╚═╝ ╚═╝   ╚═╝    ╚═════╝ ╚═════╝
 
 ROLE: Penetration Tester | Bug Bounty Hunter | Security Researcher
 FOCUS: Security Tooling, Open-Source Tech & Digital Innovation
@@ -31,9 +31,9 @@ PORT      STATE    SERVICE                 VERSION
     <img src="images/htb-icon.svg" alt="Hack The Box" />
   </a>
   <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
+    <img src="images/logo-linkedin.svg" alt="LinkedIn" />
   </a>
   <a href="https://x.com" target="_blank">
-    <img src="https://img.shields.io/twitter/url" alt="X" />
+    <img src="images/logo-x.svg" alt="X" />
   </a>
 </p>

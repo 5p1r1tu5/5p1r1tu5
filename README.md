@@ -5,24 +5,24 @@
 <h2 align="center">root@5p1r1tu5:~# whoami</h2>
 
 ```bash
-+ ███████╗██████╗  ██╗██████╗  ██╗████████╗██╗   ██╗███████╗
-+ ██╔════╝██╔══██╗███║██╔══██╗███║╚══██╔══╝██║   ██║██╔════╝
-+ ███████╗██████╔╝╚██║██████╔╝╚██║   ██║   ██║   ██║███████╗
-+ ╚════██║██╔═══╝  ██║██╔══██╗ ██║   ██║   ██║   ██║╚════██║
-+ ███████║██║      ██║██║  ██║ ██║   ██║   ╚██████╔╝███████║
-+ ╚══════╝╚═╝      ╚═╝╚═╝  ╚═╝ ╚═╝   ╚═╝    ╚═════╝ ╚══════╝
-+ 
-+ [+] ROLE & FOCUS
-+     • Penetration Tester | Bug Bounty Hunter
-+     • Security Tooling & Open-Source Technology Exploration
-+     • Digital Innovation & Cybersecurity Research
-+ 
-+ [+] CORE SKILLS & EXPLORATION
-+     Networking & Troubleshooting        [███████░░░] ACTIVE
-+     Linux System Exploration            [███████░░░] ACTIVE
-+     Programming, Scripting & Automation [██████░░░░] BUILDING
-+     CTF Challenges & Vuln Analysis      [██████░░░░] GRINDING
-+     Ethical Hacking & Security Research [███████░░░] EXPLORING
+ ███████╗██████╗  ██╗██████╗  ██╗████████╗██╗   ██╗███████╗
+ ██╔════╝██╔══██╗███║██╔══██╗███║╚══██╔══╝██║   ██║██╔════╝
+ ███████╗██████╔╝╚██║██████╔╝╚██║   ██║   ██║   ██║███████╗
+ ╚════██║██╔═══╝  ██║██╔══██╗ ██║   ██║   ██║   ██║╚════██║
+ ███████║██║      ██║██║  ██║ ██║   ██║   ╚██████╔╝███████║
+ ╚══════╝╚═╝      ╚═╝╚═╝  ╚═╝ ╚═╝   ╚═╝    ╚═════╝ ╚══════╝
+ 
+ [+] ROLE & FOCUS
+     • Penetration Tester | Bug Bounty Hunter
+     • Security Tooling & Open-Source Technology Exploration
+     • Digital Innovation & Cybersecurity Research
+ 
+ [+] CORE SKILLS & EXPLORATION
+     Networking & Troubleshooting        [███████░░░] ACTIVE
+     Linux System Exploration            [███████░░░] ACTIVE
+     Programming, Scripting & Automation [██████░░░░] BUILDING
+     CTF Challenges & Vuln Analysis      [██████░░░░] GRINDING
+     Ethical Hacking & Security Research [███████░░░] EXPLORING
 ```
 
 <p align="center">

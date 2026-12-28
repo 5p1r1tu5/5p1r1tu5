@@ -25,7 +25,7 @@ PORT      STATE    SERVICE                 VERSION
 
 <p align="center">
   <a href="https://tryhackme.com/p/5p1r1tu5V" target="_blank">
-    <img src="images/tryhackme.svg="TryHackMe" />
+    <img src="images/tryhackme.svg"TryHackMe" />
   </a>
   <a href="https://profile.hackthebox.com/profile/019ce0f4-51e3-7270-b8de-ee7d042b8288" target="_blank">
     <img src="images/htb-icon.svg" alt="Hack The Box" />

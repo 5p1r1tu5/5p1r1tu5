@@ -1,16 +1,41 @@
-## Hi there 👋
+<p align="center">
+  <img src="coding.gif" width="300" alt="5p1r1tu5 Animation" />
+</p>
 
-<!--
-**5p1r1tu5/5p1r1tu5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">root@5p1r1tu5:~# whoami</h2>
 
-Here are some ideas to get you started:
+```diff
++ ███████╗██████╗  ██╗██████╗  ██╗████████╗██╗   ██╗███████╗
++ ██╔════╝██╔══██╗███║██╔══██╗███║╚══██╔══╝██║   ██║██╔════╝
++ ███████╗██████╔╝╚██║██████╔╝╚██║   ██║   ██║   ██║███████╗
++ ╚════██║██╔═══╝  ██║██╔══██╗ ██║   ██║   ██║   ██║╚════██║
++ ███████║██║      ██║██║  ██║ ██║   ██║   ╚██████╔╝███████║
++ ╚══════╝╚═╝      ╚═╝╚═╝  ╚═╝ ╚═╝   ╚═╝    ╚═════╝ ╚══════╝
++ 
++ [+] ROLE & FOCUS
++     • Penetration Tester | Bug Bounty Hunter
++     • Security Tooling & Open-Source Technology Exploration
++     • Digital Innovation & Cybersecurity Research
++ 
++ [+] CORE SKILLS & EXPLORATION
++     Networking & Troubleshooting        [███████░░░] ACTIVE
++     Linux System Exploration            [███████░░░] ACTIVE
++     Programming, Scripting & Automation [██████░░░░] BUILDING
++     CTF Challenges & Vuln Analysis      [██████░░░░] GRINDING
++     Ethical Hacking & Security Research [███████░░░] EXPLORING
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://tryhackme.com" target="_blank">
+    <img src="https://shields.io" alt="TryHackMe" />
+  </a>
+  <a href="https://hackthebox.com" target="_blank">
+    <img src="https://shields.io" alt="Hack The Box" />
+  </a>
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com" target="_blank">
+    <img src="https://shields.io" alt="X" />
+  </a>
+</p>

@@ -28,12 +28,12 @@ PORT      STATE    SERVICE                 VERSION
     <img src="https://shields.io" alt="TryHackMe" />
   </a>
   <a href="https://profile.hackthebox.com/profile/019ce0f4-51e3-7270-b8de-ee7d042b8288" target="_blank">
-    <img src="images/htb-icon" alt="Hack The Box" />
+    <img src="images/htb-icon.svg" alt="Hack The Box" />
   </a>
   <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
   <a href="https://x.com" target="_blank">
-    <img src="https://img.shields.io/twitter/url)" alt="X" />
+    <img src="https://img.shields.io/twitter/url" alt="X" />
   </a>
 </p>

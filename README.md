@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="images/charm.jpg" width="300" alt="5p1r1tu5 Animation" />
+  <img src="images/charm.jpg" width="350" alt="5p1r1tu5 Animation" />
 </p>
 
-<h2 align="center">root@5p1r1tu5:~# nmap -sV -p- localhost</h2>
+<h2 align="center">root@5p1r1tu5:~# nmap -sV -p- 127.0.0.1</h2>
 
 ```yaml
 ███████╗██████╗  ██╗██████╗  ██╗████████╗██╗   ██╗███████╗

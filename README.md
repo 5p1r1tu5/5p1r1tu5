@@ -31,7 +31,7 @@ PORT      STATE    SERVICE                 VERSION
     <img src="images/hackthebox.svg" height="30" alt="Hack The Box" />
   </a>
   <a href="https://linkedin.com" target="_blank">
-    <img src="images/logo-linkedin+.png" height="30" alt="LinkedIn" />
+    <img src="images/linkedin+.png" height="30" alt="LinkedIn" />
   </a>
   <a href="https://x.com" target="_blank">
     <img src="images/X-d.png" height="30" alt="X" />

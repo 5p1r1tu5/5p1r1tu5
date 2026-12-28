@@ -25,15 +25,15 @@ PORT      STATE    SERVICE                 VERSION
 
 <p align="center">
   <a href="https://tryhackme.com/p/5p1r1tu5V" target="_blank">
-    <img src="images/tryhackme.svg"TryHackMe" />
+    <img src="images/tryhackme.svg" height="32" alt="TryHackMe" />
   </a>
   <a href="https://profile.hackthebox.com/profile/019ce0f4-51e3-7270-b8de-ee7d042b8288" target="_blank">
-    <img src="images/htb-icon.svg" alt="Hack The Box" />
+    <img src="images/htb-icon.svg" height="32" alt="Hack The Box" />
   </a>
   <a href="https://linkedin.com" target="_blank">
-    <img src="images/logo-linkedin.svg" alt="LinkedIn" />
+    <img src="images/logo-linkedin.svg" height="32" alt="LinkedIn" />
   </a>
   <a href="https://x.com" target="_blank">
-    <img src="images/logo-x.svg" alt="X" />
+    <img src="images/logo-x.svg" height="32" alt="X" />
   </a>
 </p>

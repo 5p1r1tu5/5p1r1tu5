@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/charm2.jpg" width="450" alt="5p1r1tu5 Animation" /> <img src="images/charm.jpg" width="450" alt="5p1r1tu5 Animation"/>
+  <img src="images/charm2.jpg" width="450" alt="5p1r1tu5 Animation" /><img src="images/charm.jpg" width="450" alt="5p1r1tu5 Animation"/>
   <img src="images/charm3.jpg" width="450" alt="5p1r1tu5 Animation" />
 </p>
 

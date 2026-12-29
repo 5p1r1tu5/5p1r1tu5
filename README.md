@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/charm2.jpg" width="450" alt="5p1r1tu5 Animation" />
+  <img src="images/charm2.jpg" width="250" alt="5p1r1tu5 Animation" />
 </p>
 
 <h2 align="center"><code><strong>root@5p1r1tu5:~# nmap -sV -p- 127.0.0.1</strong></code></h2>
